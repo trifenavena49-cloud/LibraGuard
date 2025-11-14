@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f6f9;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  padding: 40px;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.btn-primary { background: #004080; color: #fff; }
+.btn-success { background: #008060; color: #fff; }
+.btn-danger { background: #c00; color: #fff; }
+
+.form-container {
+  margin-top: 80px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 250px;
+}
+
+.navbar {
+  padding: 20px;
+  background: #004080;
+  color: white;
+}
+
+.menu-dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.menu-dashboard a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 600px) {
+  .menu-dashboard {
+    flex-direction: column;
+  }
+}
